@@ -1,0 +1,413 @@
+1.	Python 3.14.0 (tags/v3.14.0:ebf955d, Oct  7 2025, 10:15:03) [MSC v.1944 64 bit (AMD64)] on win32
+2.	Type "help", "copyright", "credits" or "license" for more information.
+3.	>>> print("Hello")
+4.	Hello
+5.	>>> x = 10
+6.	>>> print(x)
+7.	10
+8.	>>> x = 10 - 5
+9.	>>> print(x)
+10.	5
+11.	>>> x = "Shivam Rajput"
+12.	>>> print(x)
+13.	Shivam Rajput
+14.	>>>  s = 10
+15.	File "<python-input-7>", line 1
+16.	s = 10
+17.	IndentationError: unexpected indent
+18.	>>> s = 10
+19.	>>> t = 15
+20.	>>> print(t-s)
+21.	5
+22.	>>> a = 10
+23.	>>> b = 20
+24.	>>> print(a+b)
+25.	30
+26.	>>> x=float(3)
+27.	>>> print(x)
+28.	3.0
+29.	>>> x=12.34
+30.	>>> print(x)
+31.	12.34
+32.	>>> x=str(3)
+33.	>>> print(x)
+34.	3
+35.	>>> x=float(576)
+36.	>>> print(x)
+37.	576.0
+38.	>>> x=(5
+39.	... print(x)
+40.	...
+41.	File "<python-input-22>", line 1
+42.	x=(5
+43.	^
+44.	SyntaxError: '(' was never closed
+45.	>>>
+46.	>>> x= ("I am in SAITM")
+47.	>>> print(x)
+48.	I am in SAITM
+49.	>>> x=str(4)
+50.	>>> print(x)
+51.	4
+52.	>>> x=str(4)
+53.	>>> print(type(x))
+54.	<class 'str'>
+55.	>>> x=float(76.54)
+56.	>>> print(x)
+57.	76.54
+58.	>>> x=str(476)
+59.	>>> print(x)
+60.	476
+61.	>>> x=str(6345634456435)
+62.	>>> print(type(x))
+63.	<class 'str'>
+64.	>>> print("To change the \n Line")
+65.	To change the
+66.	Line
+67.	>>> print("First") print("Second")
+68.	File "<python-input-37>", line 1
+69.	print("First") print("Second")
+70.	^^^^^
+71.	SyntaxError: invalid syntax. Did you mean 'in'?
+72.	>>> print("First") print("Second")
+73.	File "<python-input-38>", line 1
+74.	print("First") print("Second")
+75.	^^^^^
+76.	SyntaxError: invalid syntax. Did you mean 'in'?
+77.	>>> print("To change The Line")
+78.	To change The Line
+79.	>>> print(5-4)
+80.	1
+81.	>>> print(5*8)
+82.	40
+83.	>>> print(5/4)
+84.	1.25
+85.	>>> print(5//4)
+86.	1
+87.	>>> print(5%5)
+88.	0
+89.	>>> print(8/40)
+90.	0.2
+91.	>>> print(40/8)
+92.	5.0
+93.	>>> print(40//8)
+94.	5
+95.	>>> print(10/2)
+96.	5.0
+97.	>>> print(10//2)
+98.	5
+99.	>>> print(2/2)
+100.	1.0
+101.	>>> print(2//2)
+102.	1
+103.	>>> print(500/5)
+104.	100.0
+105.	>>> print(500//5)
+106.	100
+107.	>>> a = 20
+108.	>>> print("My age is ",a,"years old")
+109.	My age is  20 years old
+110.	>>> a = 40
+111.	>>> print("My age is ",a, "year older")
+112.	My age is  40 year older
+113.	>>> a= 20
+114.	>>> b= 4=
+115.	File "<python-input-59>", line 1
+116.	b= 4=
+117.	^
+118.	SyntaxError: cannot assign to literal
+119.	>>> a=20
+120.	>>> b=40
+121.	>>> print("My age is ",b-a,"year older")
+122.	My age is  20 year older
+123.	>>> a=500
+124.	>>> b=2
+125.	>>> print("MY age is ",a*b-a/b,"year older")
+126.	MY age is  750.0 year older
+127.	>>> x=y=z=15
+128.	>>> print(z)
+129.	15
+130.	>>> print(x)
+131.	15
+132.	>>> print(y)
+133.	15
+134.	>>> x=15
+135.	>>> y="abcd"
+136.	>>> print(a+b)
+137.	502
+138.	>>> print(x,y)
+139.	15 abcd
+140.	>>> print(x-y)
+141.	Traceback (most recent call last):
+142.	File "<python-input-74>", line 1, in <module>
+143.	print(x-y)
+144.	~^~
+145.	TypeError: unsupported operand type(s) for -: 'int' and 'str'
+146.	>>> print(x,y)
+147.	15 abcd
+148.	>>> print(x*y)
+149.	abcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcd
+150.	>>> x=5
+151.	>>> y="4"
+152.	>>> print(x*y)
+153.	44444
+154.	>>> z="Shivam"
+155.	>>> print(z[1:4])
+156.	hiv
+157.	>>> x="Alok Gupta"
+158.	>>> print(x[2:7])
+159.	ok Gu
+160.	>>> x="SHIVAMSINGHRAJPUT"
+161.	>>> print(x[0:15])
+162.	SHIVAMSINGHRAJP
+163.	>>> x="SHIVAMRAJPUT"
+164.	>>> print(x[0:11])
+165.	SHIVAMRAJPU
+166.	>>> print(x[0:12])
+167.	SHIVAMRAJPUT
+168.	>>> print(x[0:])
+169.	SHIVAMRAJPUT
+170.	>>> print(x[-4:-2])
+171.	JP
+172.	>>> a="abcde"
+173.	>>> print(a.upper())
+174.	ABCDE
+175.	>>> print(a.lower())
+176.	abcde
+177.	>>> z="ABCDE"
+178.	>>> print(z.lower())
+179.	abcde
+180.	>>> print(z.replace("B","K"))
+181.	AKCDE
+182.	>>> print(z.replace("C","S"))
+183.	ABSDE
+184.	>>> print(z.replace("A","S","B","H","C","I","D","V","E","AM"))
+185.	Traceback (most recent call last):
+186.	File "<python-input-98>", line 1, in <module>
+187.	print(z.replace("A","S","B","H","C","I","D","V","E","AM"))
+188.	~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+189.	TypeError: replace() takes at most 3 arguments (10 given)
+190.	>>>
+191.	>>> #Assighnment Operators
+192.	>>> # = , += , -= , *= , /= , %= , //= , **=
+193.	>>>
+194.	>>>
+195.	>>>
+196.	>>> a=12
+197.	>>> a+=5
+198.	>>> print(a)
+199.	17
+200.	>>> # a=a+5
+201.	>>> a=12
+202.	>>> a+=7
+203.	>>> print(a)
+204.	19
+205.	>>> # a=a+7
+206.	>>> a18
+207.	Traceback (most recent call last):
+208.	File "<python-input-127>", line 1, in <module>
+209.	a18
+210.	NameError: name 'a18' is not defined
+211.	>>> a=18
+212.	>>> a+=2
+213.	>>> print(a)
+214.	20
+215.	>>> a=20
+216.	>>> a-=10
+217.	>>> print(a)
+218.	10
+219.	>>>
+220.	>>> a=15
+221.	>>> a*=5
+222.	>>> print(a)
+223.	75
+224.	>>> a=25
+225.	>>> a/=5
+226.	>>> print(a)
+227.	5.0
+228.	>>>>>> a=23
+229.	>>> b=12
+230.	>>> print("age is :",a)
+231.	age is : 23
+232.	>>> print(f"my age is {a} years")
+233.	my age is 23 years
+234.	>>> printf(calculate {a+b}")
+235.	File "<python-input-103>", line 1
+236.	printf(calculate {a+b}")
+237.	^
+238.	SyntaxError: unterminated string literal (detected at line 1)
+239.	>>> x = txt.centre(30)
+240.	Traceback (most recent call last):
+241.	File "<python-input-104>", line 1, in <module>
+242.	x = txt.centre(30)
+243.	^^^
+244.	NameError: name 'txt' is not defined
+245.	>>> a=45
+246.	>>> print(a)
+247.	45
+248.	>>> a=2
+249.	>>> y=3
+250.	>>> print(x**y)
+251.	Traceback (most recent call last):
+252.	File "<python-input-109>", line 1, in <module>
+253.	print(x**y)
+254.	~^^~
+255.	TypeError: unsupported operand type(s) for ** or pow(): 'str' and 'int'
+256.	>>> x=2
+257.	>>> y=3
+258.	>>> print(x**y)
+259.	8
+260.	>>> #Arithmatic Operators
+261.	>>> #Assighnment Operators
+262.	>>> # = , += , -= , *= , /= , %= , //= , **=
+263.	>>>
+264.	>>>
+265.	>>>
+266.	>>> a=12
+267.	>>> a+=5
+268.	>>> print(a)
+269.	17
+270.	>>> # a=a+5
+271.	>>> a=12
+272.	>>> a+=7
+273.	>>> print(a)
+274.	19
+275.	>>> # a=a+7
+276.	>>> a18
+277.	Traceback (most recent call last):
+278.	File "<python-input-127>", line 1, in <module>
+279.	a18
+280.	NameError: name 'a18' is not defined
+281.	>>> a=18
+282.	>>> a+=2
+283.	>>> print(a)
+284.	20
+285.	>>> a=20
+286.	>>> a-=10
+287.	>>> print(a)
+288.	10
+289.	>>>
+290.	>>> a=15
+291.	>>> a*=5
+292.	>>> print(a)
+293.	75
+294.	>>> a=25
+295.	>>> a/=5
+296.	>>> print(a)
+297.	5.0
+298.	>>> a=500
+299.	>>> a%=5
+300.	>>> print(a)
+301.	0
+302.	>>> print(12 == 13)
+303.	False
+304.	>>> print(12 != 13)
+305.	True
+306.	>>> print(500 = 2*250)
+307.	File "<python-input-146>", line 1
+308.	print(500 = 2*250)
+309.	^^^^^
+310.	SyntaxError: expression cannot contain assignment, perhaps you meant "=="?
+311.	>>> print(500 == 500)
+312.	True
+313.	>>> print(12 > 13)
+314.	False
+315.	>>> print(15<12)
+316.	False
+317.	>>> print(15 < 18)
+318.	True
+319.	>>> print( 20000000 == 20000000)
+320.	True
+321.	>>> print( 12 >= 13)
+322.	False
+323.	>>> print(12 >= 10)
+324.	True
+325.	>>> print(15 >= 15)
+326.	True
+327.	>>> print(50 <= 50)
+328.	True
+329.	>>> print(40 <= 60)
+330.	True
+331.	>>> print(500 <= 400)
+332.	False
+333.	>>> x = 15
+334.	>>> print(10 < x < 20)
+335.	True
+336.	>>> x 500
+337.	File "<python-input-160>", line 1
+338.	x 500
+339.	^^^
+340.	SyntaxError: invalid syntax
+341.	>>> x = 500
+342.	>>> print( 400< x < 600)
+343.	True
+344.	>>> x = 4000
+345.	>>> print(5000 > x > 3999)
+346.	True
+347.	>>>
+348.	>>>
+349.	>>>
+350.	>>> #Logical Operators : used to combine cnditional statements # and , or , not
+351.	>>>
+352.	>>> print(12 > 15 and 15 <20)
+353.	False
+354.	>>> print(500 > 400 and 300 < 301)
+355.	True
+356.	>>> print(499 > 500 and 500 > 400)
+357.	False
+358.	>>> print(400 > 600 or 600 > 500)
+359.	True
+360.	>>> print(399 > 200 or 400 < 900)
+361.	True
+362.	>>> print(549 > 550 or 683 < 684)
+363.	True
+364.	>>> print(not(12 > 15 or 15 < 20))
+365.	False
+366.	>>> print(not(15 > 10 or 12 < 20))
+367.	False
+368.	>>> print(not(400 > 389 or 399 < 500))
+369.	False
+370.	>>> print(not(10 > 8 and 25 < 30))
+371.	False
+372.	>>> print(not(75 > 60 and 60 < 75))
+373.	False
+374.	>>>
+375.	>>>
+376.	>>>
+377.	>>> #Bitwise Operators : used to compare binary numbers
+378.	>>> # & , | , ^ , ~ , << , >>
+379.	>>>
+380.	>>> x = 6
+381.	>>> y = 3
+382.	>>> print(x & y)
+383.	2
+384.	>>> print(x | y)
+385.	7
+386.	>>> print(x ^ y)
+387.	5
+388.	>>> print(x ~ y)
+389.	File "<python-input-192>", line 1
+390.	print(x ~ y)
+391.	^^^^^
+392.	SyntaxError: invalid syntax. Perhaps you forgot a comma?
+393.	>>> print(x ^ y)
+394.	5
+395.	>>> print(x << y)
+396.	48
+397.	>>> print(x >> y)
+398.	0
+399.	>>> print(~x)
+400.	-7
+401.	>>> a= 12
+402.	>>> b= 23
+403.	>>> if a>b;
+404.	File "<python-input-199>", line 1
+405.	if a>b;
+406.	^
+407.	SyntaxError: invalid syntax
+408.	>>> a= 12
+409.	>>> b= 23
+410.	>>> print("A is Greater than B")
+411.	A is Greater than B
+412.	>>> print("A is less than B")
+413.	A is less than B
